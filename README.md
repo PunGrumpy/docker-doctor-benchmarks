@@ -10,28 +10,28 @@ The scores below are produced by GitHub Actions on a monthly cron (and on demand
 
 | Rank | Project | Score | Errors | Warnings | Info | Docker files | Commit |
 | --: | --- | :-- | --: | --: | --: | --: | :-: |
-| 1 | [Plausible](https://github.com/plausible/analytics) | <img src="assets/status/excellent.svg" alt="Excellent" width="10" height="10"> `███████████████████░` **96**/100 | 0 | 0 | 3 | 1 | `02cfac1` |
-| 2 | [Sentry](https://github.com/getsentry/sentry) | <img src="assets/status/excellent.svg" alt="Excellent" width="10" height="10"> `███████████████████░` **93**/100 | 0 | 1 | 1 | 1 | `063a6cb` |
-| 3 | [Grafana](https://github.com/grafana/grafana) | <img src="assets/status/good.svg" alt="Good" width="10" height="10"> `██████████████████░░` **88**/100 | 5 | 171 | 81 | 96 | `01f74f7` |
-| 4 | [Uptime Kuma](https://github.com/louislam/uptime-kuma) | <img src="assets/status/good.svg" alt="Good" width="10" height="10"> `█████████████████░░░` **87**/100 | 0 | 17 | 10 | 8 | `cbd357e` |
-| 5 | [Appsmith](https://github.com/appsmithorg/appsmith) | <img src="assets/status/good.svg" alt="Good" width="10" height="10"> `█████████████████░░░` **86**/100 | 0 | 16 | 9 | 7 | `7bf6d36` |
-| 6 | [Outline](https://github.com/outline/outline) | <img src="assets/status/good.svg" alt="Good" width="10" height="10"> `█████████████████░░░` **83**/100 | 0 | 9 | 4 | 3 | `5b13e91` |
-| 7 | [Ghost](https://github.com/TryGhost/Ghost) | <img src="assets/status/good.svg" alt="Good" width="10" height="10"> `████████████████░░░░` **82**/100 | 1 | 64 | 19 | 20 | `45498ed` |
-| 8 | [Supabase](https://github.com/supabase/supabase) | <img src="assets/status/good.svg" alt="Good" width="10" height="10"> `████████████████░░░░` **79**/100 | 2 | 76 | 8 | 20 | `a05e7ec` |
-| 9 | [Twenty](https://github.com/twentyhq/twenty) | <img src="assets/status/good.svg" alt="Good" width="10" height="10"> `████████████████░░░░` **79**/100 | 1 | 15 | 11 | 5 | `6a1f828` |
-| 10 | [Cal.com](https://github.com/calcom/cal.com) | <img src="assets/status/good.svg" alt="Good" width="10" height="10"> `████████████████░░░░` **78**/100 | 1 | 25 | 9 | 7 | `f972fee` |
-| 11 | [Plane](https://github.com/makeplane/plane) | <img src="assets/status/good.svg" alt="Good" width="10" height="10"> `███████████████░░░░░` **77**/100 | 0 | 50 | 54 | 14 | `b98e1de` |
-| 12 | [Hoppscotch](https://github.com/hoppscotch/hoppscotch) | <img src="assets/status/needs-work.svg" alt="Needs Work" width="10" height="10"> `██████████████░░░░░░` **71**/100 | 0 | 27 | 11 | 5 | `39d2565` |
-| 13 | [Umami](https://github.com/umami-software/umami) | <img src="assets/status/needs-work.svg" alt="Needs Work" width="10" height="10"> `██████████████░░░░░░` **71**/100 | 0 | 17 | 4 | 3 | `559e3c6` |
-| 14 | [NocoDB](https://github.com/nocodb/nocodb) | <img src="assets/status/needs-work.svg" alt="Needs Work" width="10" height="10"> `██████████████░░░░░░` **70**/100 | 3 | 88 | 0 | 15 | `8dd1fcc` |
-| 15 | [n8n](https://github.com/n8n-io/n8n) | <img src="assets/status/needs-work.svg" alt="Needs Work" width="10" height="10"> `██████████████░░░░░░` **68**/100 | 1 | 120 | 40 | 20 | `f5ed6cc` |
-| 16 | [Immich](https://github.com/immich-app/immich) | <img src="assets/status/needs-work.svg" alt="Needs Work" width="10" height="10"> `█████████████░░░░░░░` **67**/100 | 0 | 72 | 22 | 11 | `b7510e7` |
-| 17 | [Metabase](https://github.com/metabase/metabase) | <img src="assets/status/needs-work.svg" alt="Needs Work" width="10" height="10"> `█████████████░░░░░░░` **63**/100 | 0 | 92 | 22 | 12 | `085a8e1` |
+| 1 | [Plausible](https://github.com/plausible/analytics) | <img src="assets/status/excellent.svg" alt="Excellent" width="10" height="10"> `███████████████████░` **96**/100 | 0 | 0 | 3 | 1 | `7e18293` |
+| 2 | [Grafana](https://github.com/grafana/grafana) | <img src="assets/status/good.svg" alt="Good" width="10" height="10"> `██████████████████░░` **88**/100 | 6 | 183 | 85 | 99 | `aed1c36` |
+| 3 | [Sentry](https://github.com/getsentry/sentry) | <img src="assets/status/good.svg" alt="Good" width="10" height="10"> `██████████████████░░` **88**/100 | 0 | 2 | 1 | 1 | `994330f` |
+| 4 | [Uptime Kuma](https://github.com/louislam/uptime-kuma) | <img src="assets/status/good.svg" alt="Good" width="10" height="10"> `█████████████████░░░` **87**/100 | 0 | 17 | 10 | 8 | `7ad2b5b` |
+| 5 | [Appsmith](https://github.com/appsmithorg/appsmith) | <img src="assets/status/good.svg" alt="Good" width="10" height="10"> `█████████████████░░░` **86**/100 | 0 | 16 | 9 | 7 | `1779000` |
+| 6 | [Outline](https://github.com/outline/outline) | <img src="assets/status/good.svg" alt="Good" width="10" height="10"> `█████████████████░░░` **83**/100 | 0 | 9 | 4 | 3 | `ef5e37d` |
+| 7 | [Ghost](https://github.com/TryGhost/Ghost) | <img src="assets/status/good.svg" alt="Good" width="10" height="10"> `████████████████░░░░` **81**/100 | 0 | 61 | 19 | 18 | `4ad7421` |
+| 8 | [Supabase](https://github.com/supabase/supabase) | <img src="assets/status/good.svg" alt="Good" width="10" height="10"> `████████████████░░░░` **80**/100 | 2 | 73 | 8 | 20 | `6482c70` |
+| 9 | [Twenty](https://github.com/twentyhq/twenty) | <img src="assets/status/good.svg" alt="Good" width="10" height="10"> `████████████████░░░░` **79**/100 | 1 | 15 | 11 | 5 | `1496c03` |
+| 10 | [Cal.com](https://github.com/calcom/cal.com) | <img src="assets/status/good.svg" alt="Good" width="10" height="10"> `████████████████░░░░` **78**/100 | 1 | 25 | 9 | 7 | `ae027bb` |
+| 11 | [Plane](https://github.com/makeplane/plane) | <img src="assets/status/good.svg" alt="Good" width="10" height="10"> `███████████████░░░░░` **77**/100 | 0 | 50 | 54 | 14 | `52e3c6f` |
+| 12 | [Umami](https://github.com/umami-software/umami) | <img src="assets/status/needs-work.svg" alt="Needs Work" width="10" height="10"> `██████████████░░░░░░` **72**/100 | 0 | 16 | 5 | 3 | `dbb8d60` |
+| 13 | [Hoppscotch](https://github.com/hoppscotch/hoppscotch) | <img src="assets/status/needs-work.svg" alt="Needs Work" width="10" height="10"> `██████████████░░░░░░` **71**/100 | 0 | 27 | 11 | 5 | `f690151` |
+| 14 | [NocoDB](https://github.com/nocodb/nocodb) | <img src="assets/status/needs-work.svg" alt="Needs Work" width="10" height="10"> `██████████████░░░░░░` **70**/100 | 3 | 88 | 0 | 15 | `07fc0ce` |
+| 15 | [Immich](https://github.com/immich-app/immich) | <img src="assets/status/needs-work.svg" alt="Needs Work" width="10" height="10"> `█████████████░░░░░░░` **66**/100 | 0 | 74 | 22 | 11 | `91d4ccc` |
+| 16 | [Metabase](https://github.com/metabase/metabase) | <img src="assets/status/needs-work.svg" alt="Needs Work" width="10" height="10"> `█████████████░░░░░░░` **65**/100 | 0 | 93 | 22 | 13 | `60bddbf` |
+| 17 | [n8n](https://github.com/n8n-io/n8n) | <img src="assets/status/needs-work.svg" alt="Needs Work" width="10" height="10"> `█████████████░░░░░░░` **64**/100 | 1 | 185 | 51 | 26 | `1912f33` |
 | 18 | [Dub](https://github.com/dubinc/dub) | <img src="assets/status/needs-work.svg" alt="Needs Work" width="10" height="10"> `████████████░░░░░░░░` **62**/100 | 0 | 8 | 1 | 1 | `6b463b4` |
-| 19 | [Directus](https://github.com/directus/directus) | <img src="assets/status/needs-work.svg" alt="Needs Work" width="10" height="10"> `███████████░░░░░░░░░` **57**/100 | 0 | 38 | 5 | 4 | `c40ab79` |
-| 20 | [Formbricks](https://github.com/formbricks/formbricks) | <img src="assets/status/needs-work.svg" alt="Needs Work" width="10" height="10"> `██████████░░░░░░░░░░` **51**/100 | 0 | 68 | 11 | 6 | `fa28916` |
+| 19 | [Directus](https://github.com/directus/directus) | <img src="assets/status/needs-work.svg" alt="Needs Work" width="10" height="10"> `███████████░░░░░░░░░` **57**/100 | 0 | 38 | 5 | 4 | `d1ce52c` |
+| 20 | [Formbricks](https://github.com/formbricks/formbricks) | <img src="assets/status/needs-work.svg" alt="Needs Work" width="10" height="10"> `██████████░░░░░░░░░░` **50**/100 | 4 | 71 | 11 | 7 | `608d30e` |
 
-<sub>Last updated <strong>2026-11-01T12:42:34.027Z</strong> · `@docker-doctor/cli` `0.7.0` · 20 scored, 0 failed · raw results in [`results/latest.json`](results/latest.json)</sub>
+<sub>Last updated <strong>2026-12-02T01:16:31.525Z</strong> · `@docker-doctor/cli` `0.7.0` · 20 scored, 0 failed · raw results in [`results/latest.json`](results/latest.json)</sub>
 
 <!-- LEADERBOARD:END -->
 
