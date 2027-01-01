@@ -2,7 +2,7 @@
   "doctorVersion": "0.7.0",
   "entries": [
     {
-      "commitSha": "7e18293681fbab99fc5320d077dc6d4498ccb3a2",
+      "commitSha": "943acc2bc50240f556fffb1ae43a9810898b456e",
       "composeFileCount": 0,
       "dockerfileCount": 1,
       "errorCount": 0,
@@ -15,8 +15,8 @@
       "warningCount": 0
     },
     {
-      "commitSha": "aed1c36a25220573c5d13f50f5f4aa6376697efa",
-      "composeFileCount": 65,
+      "commitSha": "6c8f7c0aed3cbe45a488d3e908048ab1a76a35db",
+      "composeFileCount": 66,
       "dockerfileCount": 34,
       "errorCount": 6,
       "githubUrl": "https://github.com/grafana/grafana",
@@ -28,7 +28,7 @@
       "warningCount": 183
     },
     {
-      "commitSha": "994330f1164fc598c6f8bb127de0611df556bdad",
+      "commitSha": "d27fbae86053e42ef41cd422a7877a1fe2feae2a",
       "composeFileCount": 0,
       "dockerfileCount": 1,
       "errorCount": 0,
@@ -41,7 +41,7 @@
       "warningCount": 2
     },
     {
-      "commitSha": "7ad2b5b65457f19c57887081e7fd0d6d3d18f01f",
+      "commitSha": "f890e8941de7c53c782f225b5ed4012b097bd699",
       "composeFileCount": 3,
       "dockerfileCount": 5,
       "errorCount": 0,
@@ -54,7 +54,7 @@
       "warningCount": 17
     },
     {
-      "commitSha": "1779000cf3bb311381bfea5c23f612f36f42154f",
+      "commitSha": "e409fe78dd5ff766c7e9e22532ee1c7c9ee5c9ee",
       "composeFileCount": 2,
       "dockerfileCount": 5,
       "errorCount": 0,
@@ -67,7 +67,7 @@
       "warningCount": 16
     },
     {
-      "commitSha": "ef5e37dc71296e6bf514f886a2ca2b84a024240f",
+      "commitSha": "ab6671dd9d3bf55990fa18e6234a79d9de9b2308",
       "composeFileCount": 1,
       "dockerfileCount": 2,
       "errorCount": 0,
@@ -80,46 +80,46 @@
       "warningCount": 9
     },
     {
-      "commitSha": "4ad74215c3168d66b49f1d9f8612731ae62687db",
+      "commitSha": "97de5d4c2ff5a0d3d849f39dc023d153007363c3",
       "composeFileCount": 10,
-      "dockerfileCount": 8,
+      "dockerfileCount": 7,
       "errorCount": 0,
       "githubUrl": "https://github.com/TryGhost/Ghost",
-      "infoCount": 19,
+      "infoCount": 18,
       "name": "Ghost",
       "score": 81,
       "scoreLabel": "Good ✅",
       "slug": "ghost",
-      "warningCount": 61
+      "warningCount": 60
     },
     {
-      "commitSha": "6482c700f9bfc7162dc3ad8b40cab9a663b14c1a",
-      "composeFileCount": 16,
-      "dockerfileCount": 4,
-      "errorCount": 2,
-      "githubUrl": "https://github.com/supabase/supabase",
-      "infoCount": 8,
-      "name": "Supabase",
-      "score": 80,
-      "scoreLabel": "Good ✅",
-      "slug": "supabase",
-      "warningCount": 73
-    },
-    {
-      "commitSha": "1496c038ad6ebfa443a3d6f4eae8df8ba2dea166",
+      "commitSha": "e4ab0c7284fadc038aa431b2c6c60267e93c886d",
       "composeFileCount": 2,
       "dockerfileCount": 3,
       "errorCount": 1,
       "githubUrl": "https://github.com/twentyhq/twenty",
       "infoCount": 11,
       "name": "Twenty",
-      "score": 79,
+      "score": 80,
       "scoreLabel": "Good ✅",
       "slug": "twenty",
-      "warningCount": 15
+      "warningCount": 14
     },
     {
-      "commitSha": "ae027bb70e694e2d2c44569f398d6cbcee0389b1",
+      "commitSha": "eebd1f8a849a7c3f8a40cc25d9096982f5e527ed",
+      "composeFileCount": 16,
+      "dockerfileCount": 3,
+      "errorCount": 2,
+      "githubUrl": "https://github.com/supabase/supabase",
+      "infoCount": 6,
+      "name": "Supabase",
+      "score": 79,
+      "scoreLabel": "Good ✅",
+      "slug": "supabase",
+      "warningCount": 71
+    },
+    {
+      "commitSha": "f54cedca20f59de526c432f06d26e26ecd71b9ee",
       "composeFileCount": 5,
       "dockerfileCount": 2,
       "errorCount": 1,
@@ -132,20 +132,20 @@
       "warningCount": 25
     },
     {
-      "commitSha": "52e3c6f4b06382eb281a274f7a36da750589f410",
+      "commitSha": "588f4f8cd0bf4248677b4eadb5f24334dc488458",
       "composeFileCount": 2,
-      "dockerfileCount": 12,
+      "dockerfileCount": 13,
       "errorCount": 0,
       "githubUrl": "https://github.com/makeplane/plane",
-      "infoCount": 54,
+      "infoCount": 57,
       "name": "Plane",
-      "score": 77,
+      "score": 76,
       "scoreLabel": "Good ✅",
       "slug": "plane",
-      "warningCount": 50
+      "warningCount": 58
     },
     {
-      "commitSha": "dbb8d606fbd4e99220fb83bcb4abad3e0f97f42a",
+      "commitSha": "71b7be542490e6b7b342e4cf6873af592fbc1833",
       "composeFileCount": 2,
       "dockerfileCount": 1,
       "errorCount": 0,
@@ -158,7 +158,7 @@
       "warningCount": 16
     },
     {
-      "commitSha": "f690151d3f262c97305f87ddf141c6c39699b21e",
+      "commitSha": "807421e03691b6c0c1355a34b7dbde17a7a16200",
       "composeFileCount": 2,
       "dockerfileCount": 3,
       "errorCount": 0,
@@ -171,7 +171,7 @@
       "warningCount": 27
     },
     {
-      "commitSha": "07fc0ce8e574fdb8acee5b9c83dc6b715780b70e",
+      "commitSha": "67ed717116c96d8e6b118d7c9a22bc25244129fc",
       "composeFileCount": 15,
       "dockerfileCount": 0,
       "errorCount": 3,
@@ -184,7 +184,7 @@
       "warningCount": 88
     },
     {
-      "commitSha": "91d4ccc1ab7b832529d7853998e07999575ab4c8",
+      "commitSha": "9fb8ce76f51f86d7d84e876dc7628e8fc3f00278",
       "composeFileCount": 6,
       "dockerfileCount": 5,
       "errorCount": 0,
@@ -197,7 +197,7 @@
       "warningCount": 74
     },
     {
-      "commitSha": "60bddbf69fc45d0bc98bbab09944ddc3c6bc2c95",
+      "commitSha": "a483dd9f0af0820a32989d1b7f4284a13d8c3e4a",
       "composeFileCount": 8,
       "dockerfileCount": 5,
       "errorCount": 0,
@@ -210,20 +210,20 @@
       "warningCount": 93
     },
     {
-      "commitSha": "1912f3377fdbc34de14c38ffda7e7601c030fbf7",
+      "commitSha": "0003f074c22c93e623b9bd878a79fb66fc39e0e3",
       "composeFileCount": 11,
-      "dockerfileCount": 15,
+      "dockerfileCount": 14,
       "errorCount": 1,
       "githubUrl": "https://github.com/n8n-io/n8n",
-      "infoCount": 51,
+      "infoCount": 38,
       "name": "n8n",
-      "score": 64,
+      "score": 63,
       "scoreLabel": "Needs Work ⚠️",
       "slug": "n8n",
-      "warningCount": 185
+      "warningCount": 192
     },
     {
-      "commitSha": "6b463b4bdd9ed2fd9aa416f67b5b77d317b1471e",
+      "commitSha": "583cebf4b435774dbf3bcd74c8eecf489a479820",
       "composeFileCount": 1,
       "dockerfileCount": 0,
       "errorCount": 0,
@@ -236,7 +236,7 @@
       "warningCount": 8
     },
     {
-      "commitSha": "d1ce52c68d5d14a1c1ed3000f95e707231de89ab",
+      "commitSha": "7ef25318fc81c6d713b03e8ba2cc78ee1989facf",
       "composeFileCount": 2,
       "dockerfileCount": 2,
       "errorCount": 0,
@@ -249,19 +249,19 @@
       "warningCount": 38
     },
     {
-      "commitSha": "608d30e220d81cacd27a0975662b6df085971878",
+      "commitSha": "01319337397c1047e9dd538d4f9a5daac9b06dd8",
       "composeFileCount": 3,
       "dockerfileCount": 4,
       "errorCount": 4,
       "githubUrl": "https://github.com/formbricks/formbricks",
       "infoCount": 11,
       "name": "Formbricks",
-      "score": 50,
+      "score": 51,
       "scoreLabel": "Needs Work ⚠️",
       "slug": "formbricks",
-      "warningCount": 71
+      "warningCount": 69
     }
   ],
-  "generatedAt": "2026-12-02T01:16:31.525Z",
+  "generatedAt": "2027-01-01T14:31:20.058Z",
   "schemaVersion": 1
 }
